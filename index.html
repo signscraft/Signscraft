@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignsCraft</title>
+    <style>
+        /* Base page layout set up as a rigid layout grid */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0284c7;
+            background-image: linear-gradient(135deg, #0284c7 50%, #e0f2fe 50%);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            box-sizing: border-box;
+            
+            /* Using CSS Grid to force structural layout order */
+            display: grid;
+            grid-template-rows: 1fr auto; 
+            justify-items: center;
+            align-items: center;
+            padding: 40px 20px 20px 20px;
+        }
+
+        /* Sophisticated content card wrapping all elements */
+        .container {
+            background-color: #ffffff;
+            max-width: 560px;
+            width: 100%;
+            padding: 48px 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            align-self: center; /* Keeps the card centered on the screen */
+        }
+
+        /* Logo link wrapper with hover transition */
+        .logo-link {
+            display: inline-block;
+            margin-bottom: 32px;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .logo-link:hover {
+            transform: scale(1.02);
+            opacity: 0.95;
+        }
+
+        .logo-img {
+            display: block;
+            height: auto;
+            max-width: 100%;
+            border-radius: 8px;
+            margin: 0 auto;
+        }
+
+        /* Polished typography styling */
+        h1 {
+            color: #0f172a;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-top: 0;
+            margin-bottom: 16px;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            color: #0284c7;
+            font-size: 1.15rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-top: 0;
+            margin-bottom: 24px;
+        }
+
+        p {
+            color: #475569;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 32px;
+        }
+
+        /* Primary Inquiry Button Styling */
+        .inquiry-btn {
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #fff;
+            background-color: #0284c7;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .inquiry-btn:hover {
+            background-color: #0369a1;
+            transform: translateY(-1px);
+        }
+
+        /* Credits Button - Hard Anchored to Grid Bottom Row */
+        .credits-btn {
+            grid-row: 2; /* Explicitly targets bottom row layout */
+            margin-top: 20px;
+            background-color: rgba(15, 23, 42, 0.08); 
+            color: #1e293b;
+            border: 1px solid rgba(15, 23, 42, 0.15);
+            padding: 10px 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            border-radius: 30px;
+            cursor: pointer;
+            white-space: normal;
+            max-width: 90%;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+        
+        .credits-btn:hover {
+            background-color: rgba(15, 23, 42, 0.15);
+            transform: translateY(-1px);
+        }
+
+        /* Mobile specific color profile adjustments for optimal split-contrast */
+        @media (max-width: 768px) {
+            body {
+                grid-template-rows: auto auto;
+                padding: 40px 15px;
+            }
+            .credits-btn {
+                background-color: #ffffff;
+                color: #0284c7;
+                border: 1px solid #0284c7;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="https://imgbb.com/" class="logo-link">
+            <img src="https://i.ibb.co/9mL0WkLW/IMG-20260618-WA0002.jpg" alt="SignsCraft Logo" class="logo-img" width="140" height="140">
+        </a>
+        
+        <h1>SignsCraft: Crafting Your Brand’s Identity in Every Sign.</h1>
+        <h2>Built for Impact. Crafted for You.</h2>
+        <p>At SignsCraft, we understand that a sign is more than just a piece of material; it’s a powerful tool that communicates your brand’s identity, values, and message to the world. We are dedicated to crafting signs that not only capture attention but also leave a lasting impression on your audience.</p>
+        
+        <button class="inquiry-btn" onclick="window.location.href='https://mail.google.com/mail/u/0/#inbox?compose=DmwnWstvKCMMxSNmTvhGMdXdNKrNtLfXMMqwCjcnfbvCbzVzMMMGlrpfFVXvxnTcVhRJgGzLDwNL'">
+            For Inquiries, Contact Us
+        </button>
+    </div>
+
+    <button class="credits-btn" onclick="window.location.href='https://mail.google.com/mail/u/0/#inbox?compose=CllgCJvnrGBKkJhzVpFCJQzmhRjJLpJshxWGjZlLSZQtCLrsBdBGzqTHjNRKXwqmFfGKFsjPFWL'">
+        credits: by hake | contact me for web development services
+    </button>
+
+</body>
+</html>
